@@ -1,23 +1,22 @@
 #!/bin/sh
 clear
+sudo apt update && sudo apt upgrade -y
+sudo apt install python3 wget lolcat -y
+sleep 2
+pipx install --upgrade pip
+pipx install wheel pysetup LICENSE piglet 
+sleep 2
+clear
 echo "  WELCOME TO THE LINUX SHELL AUTOMATED SELF INSTALLER "
 sleep 2
 echo " SIT BACK AND RELAX AS THIS SCRIPT WILL NOW BEGIN"
-sleep 2
-clear
- apt update &&  apt upgrade -y
 sleep 2
 clear
  apt autoremove -y
 sleep 1
 clear
 echo " DEPENDENCIES INSTALLING NOW"
-sleep 2
- apt install nano git wget curl python python2 python3 python-pip ninvaders nsnake  -y
-sleep 2
- python -m pip install --upgrade pip
-sleep 2
- python -m pip install wheel main LICENSE lolcat
+python -m pip install wheel main LICENSE lolcat
 sleep 1
 clear
  apt install zsh xdotool dialog figlet toilet -y
